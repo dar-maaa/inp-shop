@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-11-16T19:43:56.587Z",
+  "baseUrl": "http://127.0.0.1:61226",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "cpu_throttling_rate": 4,
+  "repeats": 25,
+  "note": "Laboratory interaction latency; not field INP.",
+  "summary": {
+    "search": {
+      "baseline": {
+        "time_to_result": {
+          "n": 25,
+          "min": 836,
+          "max": 1282,
+          "mean": 984.92,
+          "median": 996,
+          "p75": 1049
+        },
+        "processing": {
+          "n": 25,
+          "min": 14.399999976158142,
+          "max": 24.599999994039536,
+          "mean": 18.659999997019767,
+          "median": 19.200000017881393,
+          "p75": 20.700000002980232
+        }
+      },
+      "optimized": {
+        "time_to_result": {
+          "n": 25,
+          "min": 655,
+          "max": 724,
+          "mean": 679.52,
+          "median": 681,
+          "p75": 691
+        },
+        "processing": {
+          "n": 25,
+          "min": 4.200000002980232,
+          "max": 7.600000008940697,
+          "mean": 5.56,
+          "median": 5.5999999940395355,
+          "p75": 5.799999997019768
+        }
+      },
+      "change_percent_median": 31.626506024096386
+    },
+    "category_filter": {
+      "baseline": {
+        "time_to_result": {
+          "n": 25,
+          "min": 109,
+          "max": 169,
+          "mean": 129.48,
+          "median": 131,
+          "p75": 136
+        },
+        "processing": {
+          "n": 25,
+          "min": 0,
+          "max": 1,
+          "mean": 0.2559999990463257,
+          "median": 0.09999999403953552,
+          "p75": 0.4000000059604645
+        }
+      },
+      "optimized": {
+        "time_to_result": {
+          "n": 25,
+          "min": 75,
+          "max": 96,
+          "mean": 82.56,
+          "median": 83,
+          "p75": 85
+        },
+        "processing": {
+          "n": 25,
+          "min": 0,
+          "max": 0.7999999970197678,
+          "mean": 0.2399999976158142,
+          "median": 0.09999999403953552,
+          "p75": 0.5
+        }
+      },
+      "change_percent_median": 36.6412213740458
+    },
+    "add_to_cart": {
+      "baseline": {
+        "time_to_result": {
+          "n": 25,
+          "min": 156,
+          "max": 284,
+          "mean": 189.48,
+          "median": 192,
+          "p75": 200
+        },
+        "processing": {
+          "n": 25,
+          "min": 0.09999999403953552,
+          "max": 1.4000000059604645,
+          "mean": 0.8160000014305114,
+          "median": 0.7999999970197678,
+          "p75": 1
+        }
+      },
+      "optimized": {
+        "time_to_result": {
+          "n": 25,
+          "min": 96,
+          "max": 146,
+          "mean": 117.24,
+          "median": 116,
+          "p75": 126
+        },
+        "processing": {
+          "n": 25,
+          "min": 0,
+          "max": 1.1000000089406967,
+          "mean": 0.26800000011920927,
+          "median": 0.10000000894069672,
+          "p75": 0.4000000059604645
+        }
+      },
+      "change_percent_median": 39.58333333333333
+    },
+    "sort_price": {
+      "baseline": {
+        "time_to_result": {
+          "n": 25,
+          "min": 126,
+          "max": 182,
+          "mean": 141.8,
+          "median": 143,
+          "p75": 146
+        },
+        "processing": {
+          "n": 25,
+          "min": 1.0999999940395355,
+          "max": 2.7999999970197678,
+          "mean": 2.048000000119209,
+          "median": 2.1000000089406967,
+          "p75": 2.2999999970197678
+        }
+      },
+      "optimized": {
+        "time_to_result": {
+          "n": 25,
+          "min": 80,
+          "max": 93,
+          "mean": 86.12,
+          "median": 86,
+          "p75": 88
+        },
+        "processing": {
+          "n": 25,
+          "min": 1.5,
+          "max": 3.1000000089406967,
+          "mean": 2.4000000005960462,
+          "median": 2.4000000059604645,
+          "p75": 2.800000011920929
+        }
+      },
+      "change_percent_median": 39.86013986013986
+    }
+  }
+}

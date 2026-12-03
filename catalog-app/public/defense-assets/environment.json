@@ -1,0 +1,17 @@
+{
+  "os": "macOS 26.6.2 (darwin 25.6.0)",
+  "cpu": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+  "cores": 8,
+  "ram_gb": 64,
+  "browser": "Google Chrome 157.0.8103.51",
+  "automation": "Playwright Chromium (bundled with Playwright)",
+  "node": "v22.23.2",
+  "viewport": {"width": 390, "height": 844},
+  "device_scale_factor": 2,
+  "cpu_throttling_rate": 4,
+  "network": "No network throttling (local static build)",
+  "dataset_size": 600,
+  "dataset_seed": 20261116,
+  "repeats_per_scenario_per_mode": 25,
+  "build": "vite production preview"
+}

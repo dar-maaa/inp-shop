@@ -1,0 +1,12 @@
+{
+  "name": "inp-shop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "defense": "node scripts/run-defense.mjs",
+    "dev": "npm run defense",
+    "catalog": "npm --prefix catalog-app run dev",
+    "install:app": "npm --prefix catalog-app install"
+  }
+}
